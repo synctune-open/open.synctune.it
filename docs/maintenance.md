@@ -24,7 +24,6 @@ Porto, SendBox, SendBox Fleet and Stainless live in `porto-containers`,
 `gh api repos/OWNER/NAME --jq '.full_name, .visibility'` before linking it, and
 link only public repositories.
 Update the company directory on `synctune.it` when changing branch entries.
-mDrive is private, so it stays unlinked.
 
 When a project has a working live app, demo or website, link it first and the
 source second, inside a `<div class="card-links">`. Mark archived repositories
