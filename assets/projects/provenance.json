@@ -54,7 +54,7 @@
     "asset": "assets/projects/etcqlite.svg",
     "sha256": "9e82859e28e710e16348f6631312cd26d05ced03786fcfcf0428473fb665542f",
     "license": "MIT",
-    "repo": "mbianchidev/etcqlite",
+    "repo": "synctune-open/etcqlite",
     "revision": "bac5543270c01e183f4853c7130faadd74ef8467",
     "source": "docs/assets/logo.svg",
     "notice": "assets/projects/licenses/etcqlite-LICENSE.txt"
@@ -104,7 +104,7 @@
     "asset": "assets/projects/sql-not-so-lite.svg",
     "sha256": "50cd380e8bb62470c8738eb58ae3c5d140bfaa9deb8e85a85a77455f723d46f9",
     "license": "MIT",
-    "repo": "mbianchidev/sql-not-so-lite",
+    "repo": "synctune-open/sql-not-so-lite",
     "revision": "66e2c1e563bb14fd50ddf558dc44a04c3d0d6539",
     "source": "docs/assets/logo.svg",
     "notice": "assets/projects/licenses/sql-not-so-lite-LICENSE.txt"
